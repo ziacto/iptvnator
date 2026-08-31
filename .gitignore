@@ -41,8 +41,6 @@ package-lock.json
 *.sublime-workspace 
 
 # IDE - VSCode 
-.vscode/*
-.vscode/settings.json 
 !.vscode/tasks.json 
 !.vscode/launch.json
 !.vscode/extensions.json 
@@ -100,3 +98,4 @@ vendor/embedded-mpv/*/runtime-manifest.json
 # MemPalace per-project files (issue #185)
 mempalace.yaml
 entities.json
+config.bat
